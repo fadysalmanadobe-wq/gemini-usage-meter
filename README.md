@@ -1,5 +1,9 @@
 # Gemini Usage Meter
 
+![Gemini Usage Meter Icon](assets/icon.png)
+
+![Gemini Usage Meter Widget Preview](assets/widget-preview.png)
+
 **Author:** Fadi Salman  
 **License:** MIT (Free & Open Source)
 
