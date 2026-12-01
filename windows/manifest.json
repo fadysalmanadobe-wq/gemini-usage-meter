@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Gemini Usage Meter",
+  "version": "1.0.0",
+  "author": "Fadi Salman",
+  "description": "Futuristic live Gemini AI Pro usage meter (5-hour window and weekly limit) reading your open usage tab locally every 5 minutes.",
+  "permissions": [
+    "alarms",
+    "storage",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://gemini.google.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Gemini Usage Meter",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
